@@ -8,3 +8,4 @@
 
 # Tools
 1. [electron-builder](https://github.com/electron-userland/electron-builder) - Create installers.
+2. [electron-store](https://github.com/sindresorhus/electron-store) - Data store for storing config data or other data you want persisted.
